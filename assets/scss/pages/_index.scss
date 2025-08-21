@@ -1,3 +1,154 @@
-.index-title {
-  font-size: 100px;
+.bg-container {
+  background-image: url('/assets/images/index/hero-bg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  padding-top: 300px;
+}
+
+.recommend {
+  background-color: #221F1E;
+
+  .card {
+    width: 277px;
+  }
+}
+
+.mw-720 {
+  max-width: 720px;
+}
+
+.btn-customer-white {
+  background-color: white;
+  border-radius: 100px;
+  color: black;
+  font-weight: 700;
+  border-width: 0;
+
+  &:hover {
+    background-color: black;
+    color: white;
+  }
+}
+
+.btn-customer-dark {
+  background-color: black;
+  border-radius: 100px;
+  color: white;
+  font-weight: 700;
+  border-width: 0;
+
+  &:hover {
+    background-color: white;
+    color: black;
+  }
+}
+
+.deco-text {
+  top: 413px;
+  left: calc(50% - 892px)
+}
+
+.deco-text-tag {
+  width: 172px;
+  height: 90px;
+  left: calc(50% - 319px);
+  top: 72px
+}
+
+.poppins {
+  font-family: 'Poppins';
+  color: #DFD2CD;
+}
+
+.img-heart {
+  border-top-right-radius: 20px;
+  border-bottom-left-radius: 20px;
+}
+
+.map-img {
+  height: 412px;
+}
+
+.number-tag {
+  font-size: 200px;
+  left: 20px;
+  top: -100px
+}
+
+.pound-tag {
+  width: 120px;
+  height: 120px;
+  top: -48px;
+  left: -48px;
+}
+
+.marquee {
+  height: 156px;
+}
+
+.box {
+  width: 300px;
+}
+
+@media(max-width: 960px) {
+  .bg-container {
+    background-image: url('/assets/images/index/hero-bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    padding-top: 112px;
+  }
+
+  .map-img {
+    height: 200px;
+  }
+
+  .number-tag {
+    font-size: 100px;
+    left: 20px;
+    top: -40px
+  }
+
+  .deco-text-tag {
+    width: 130px;
+    height: 68px;
+    left: 149px;
+    top: 0;
+  }
+
+  .pound-tag {
+    width: 52px;
+    height: 52px;
+    top: -20px;
+    left: -8px;
+  }
+
+  .marquee {
+    height: 38px;
+  }
+
+  .add-tag {
+    width: 16px;
+    height: 16px;
+  }
+
+  .box {
+    width: 100%;
+  }
+}
+
+@media(min-width: 992px) {
+  .recommend .card {
+    width: 25%;
+    max-width: 416px;
+    height: 600px;
+    transition: width 0.5s;
+
+    &:hover {
+      width: 100%;
+    }
+  }
 }

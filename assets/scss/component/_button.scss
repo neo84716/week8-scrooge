@@ -1,0 +1,26 @@
+.btn-primary-customer{
+    background-color: $primary-100;
+    color: white;
+    &:hover{
+        background-color: $primary-120;
+        color: white;
+    }
+    &:disabled{
+        background-color: $neutral-40;
+        color: $neutral-60;
+    }
+}
+
+.btn-secondary-customer{
+    background-color: $white;
+    border-color: $primary-100;
+    color: $primary-100;
+    &:hover{
+        background-color: $primary-100;
+        color: white;
+    }
+    &:disabled{
+        background-color: $neutral-40;
+        color: $neutral-60;
+    }
+}
